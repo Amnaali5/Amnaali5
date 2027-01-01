@@ -21,11 +21,11 @@
 <a href="https://github.com/Amnaali5/trustless-rosca"><picture><source media="(prefers-color-scheme: dark)" srcset="coin-dark.svg"><img src="coin-light.svg" width="49%" alt="trustless rosca"></picture></a>
 <a href="https://github.com/Amnaali5/pawtrack"><picture><source media="(prefers-color-scheme: dark)" srcset="paw-dark.svg"><img src="paw-light.svg" width="49%" alt="pawtrack"></picture></a>
 </p>
+<!-- 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="heading-cloud-dark.svg"><img src="heading-cloud-light.svg" width="100%" alt="cloud projects"></picture></p> -->
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="heading-cloud-dark.svg"><img src="heading-cloud-light.svg" width="100%" alt="cloud projects"></picture></p>
-
-<p align="center">
+<!-- <p align="center">
 <a href="https://github.com/Amnaali5/aws-cloud-projects/tree/main/01-scalable-web-app"><picture><source media="(prefers-color-scheme: dark)" srcset="cloud-dark.svg"><img src="cloud-light.svg" width="49%" alt="scalable web app"></picture></a>
 <a href="https://github.com/Amnaali5/aws-cloud-projects/tree/main/02-microservices-cicd"><picture><source media="(prefers-color-scheme: dark)" srcset="boxes-dark.svg"><img src="boxes-light.svg" width="49%" alt="microservices + ci/cd"></picture></a>
-</p>
+</p> -->
 
